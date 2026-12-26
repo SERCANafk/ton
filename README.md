@@ -1,4 +1,4 @@
-gaghsjhhdhsuszz<div align="center">
+forge verify-contract 0x324eca20b358b18e48f2611f7452560ce3b3c1bb src/ContractFile.sol:ContractName --verifier etherscan --verifier-url "https://api.etherscan.io/v2/api?chainid=2201" --etherscan-api-key YourEtherscanApiKey --watchgaghsjhhdhsuszz<div align="center">
   <a href="https://ton.org">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./doc/assets/logo_dark.svg">
